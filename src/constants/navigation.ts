@@ -2,7 +2,7 @@ export const navigationItems = [
   { label: 'Home', href: '/' },
   { label: 'About Me', href: '/about' },
   { label: 'Explore Book', href: '/book' },
-  { label: 'quiz', href: '/quiz' },
+  { label: 'Quiz', href: '/quiz' },
   { label: 'Scholarship', href: '/scholarship' },
   { label: 'Contact', href: '/contact' },
 ] as const;
