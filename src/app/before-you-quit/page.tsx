@@ -20,9 +20,9 @@ const syne = { className: '' };
 /*  EDIT THESE FIRST                                                          */
 /* -------------------------------------------------------------------------- */
 const PREORDER_URL = 'https://selar.com/beforeyouquitthe9to5toownershiptransitionplan'; // paste your retailer link
-const RELEASE_DATE = 'Nov 5th 2026';
+const RELEASE_DATE = 'January 2027';
 const FORMATS = 'Hardcover and E-book';
-const BONUS_DEADLINE = 'Nov 30th 2026';
+const BONUS_DEADLINE = '31st December 2026';
 const BONUS_TIMING = '11:59 PM';
 const DISCOUNT = '15%';
 
@@ -139,7 +139,7 @@ const bonuses = [
   },
   {
     title: 'Live launch session with Ruky',
-    text: 'An online session on building your transition plan, with time for questions.',
+    text: 'An online session in January 2027 on building your transition plan, with time for questions. Date and joining details will be emailed to you.',
   },
   {
     title: `${DISCOUNT} off 9 to 5 to Ownership coaching`,
@@ -168,7 +168,7 @@ const faqs = [
   { q: 'Which formats are available?', a: `${FORMATS}.` },
   {
     q: 'How do I claim my pre-order bonuses?',
-    a: `Submit your order number through the form on this page before ${BONUS_DEADLINE}.`,
+    a: `Pre-order by 11:59 PM GMT on 31 December 2026, then submit your order number through the form on this page by the same deadline. Your bonuses will be emailed to you before release day. ${BONUS_DEADLINE}.`,
   },
   {
     q: 'Can I order copies for my team or community?',
